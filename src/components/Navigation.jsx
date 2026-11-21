@@ -8,8 +8,8 @@ export function Nav() {
     { name: "Головна", url: "/" },
     { name: "Біографія", url: "/bio" },
     { name: "Соц. Мережі", url: "/socials" },
+    { name: "Вікторина", url: "/quiz" },
     { name: "Музика", url: "/songs" },
-    { name: "Галерея", url: "/gallery" },
   ];
 
   const [active, setActive] = useState(false);

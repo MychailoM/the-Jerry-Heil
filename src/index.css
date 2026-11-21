@@ -160,7 +160,6 @@ body {
     border: 2px solid rgba(16, 20, 21, 0.8);
     border-radius: 999px;
     background: var(--gray-silver-mint);
-    transition: background 0.3s ease;
 }
 
 ::-webkit-scrollbar-thumb:hover {

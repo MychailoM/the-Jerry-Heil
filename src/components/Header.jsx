@@ -33,8 +33,8 @@ export function Header() {
               </NavLink>
             </li>
             <li className="header-nav-item">
-              <NavLink to="/" className="header-nav-link">
-                Галерея
+              <NavLink to="/quiz" className="header-nav-link">
+                Вікторина
               </NavLink>
             </li>
           </ul>

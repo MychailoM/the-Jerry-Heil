@@ -26,13 +26,13 @@ const SocialsBox = styled.div`
 `;
 
 const socials = [
-  { name: "Instagram", icon: "icon-instagram", url: "https://www.instagram.com/" },
-  { name: "Telegram", icon: "icon-telegram", url: "https://telegram.org/" },
-  { name: "YouTube", icon: "icon-youtube", url: "https://www.youtube.com/" },
-  { name: "TikTok", icon: "icon-tiktok", url: "https://www.tiktok.com/" },
-  { name: "YouTube Music", icon: "icon-youtubemusic", url: "https://music.youtube.com/" },
-  { name: "Apple Music", icon: "icon-applemusic", url: "https://music.apple.com/" },
-  { name: "Spotify", icon: "icon-spotify", url: "https://open.spotify.com/" },
+  { name: "Instagram", icon: "icon-instagram", url: "https://www.instagram.com/thejerryheil/" },
+  { name: "Telegram", icon: "icon-telegram", url: "https://t.me/s/jerryheil?before=10276" },
+  { name: "YouTube", icon: "icon-youtube", url: "https://www.youtube.com/channel/UCCf5_svdP2LGjhgt6nfXXYg" },
+  { name: "TikTok", icon: "icon-tiktok", url: "https://www.tiktok.com/@jerryheil" },
+  { name: "YouTube Music", icon: "icon-youtubemusic", url: "https://music.youtube.com/@JERRY_HEIL" },
+  { name: "Apple Music", icon: "icon-applemusic", url: "https://music.apple.com/us/artist/jerry-heil/1300248034" },
+  { name: "Spotify", icon: "icon-spotify", url: "https://open.spotify.com/artist/71DkA619tW0bpaMi4QBzmr" },
 ];
 
 export function SocialsLink() {
