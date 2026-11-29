@@ -7,14 +7,12 @@ export function SongsList() {
   const [selectedSong, setSelectedSong] = useState(null);
   const [sortOrder, setSortOrder] = useState("newest");
 
-  // Перетворення DD.MM.YYYY у timestamp
   const parseDate = (date) => {
     const [day, month, year] = date.split(".").map(Number);
 
     return new Date(year, month - 1, day).getTime();
   };
 
-  // Сортування пісень
   const sortedSongs = useMemo(() => {
     return [...songs].sort((a, b) => {
       const dateA = parseDate(a.date);
@@ -26,7 +24,6 @@ export function SongsList() {
     });
   }, [sortOrder]);
 
-  // Закриття модального вікна клавішею Escape
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === "Escape") {
@@ -43,7 +40,7 @@ export function SongsList() {
 
   return (
     <>
-      {/* Панель сортування */}
+
       <div className="songs-toolbar">
         <div className="songs-count">
           Усього пісень: <strong>{songs.length}</strong>
@@ -71,7 +68,7 @@ export function SongsList() {
         </div>
       </div>
 
-      {/* Список пісень */}
+
       <ul className="songs-list">
         {sortedSongs.map((song) => (
           <li className="songs-item" key={song.id}>
@@ -80,6 +77,7 @@ export function SongsList() {
                 className="songs-image"
                 src={`/photos/songs-preview/${song.id}.jpg`}
                 alt={song.name}
+                loading="lazy"
               />
             </div>
 

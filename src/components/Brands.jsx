@@ -69,10 +69,10 @@ export function Brands() {
       <BrandItems>
         {(
           <div>
-            <BrandsLink to="/" aria-label="Jerelo">
+            <BrandsLink to="/jerelo" aria-label="Jerelo">
               <img alt="Jerelo" src="/photos/general/jerelo.png" />
             </BrandsLink>
-            <BrandsLink to="/" aria-label="Nova">
+            <BrandsLink to="/nova" aria-label="Nova">
               <img alt="Nova" src="/photos/general/nova.png" />
             </BrandsLink>
           </div>

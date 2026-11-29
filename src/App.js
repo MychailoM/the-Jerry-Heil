@@ -7,6 +7,8 @@ import { Bio } from './pages/Bio';
 import { Socials } from './pages/Socials';
 import { Songs } from './pages/Songs';
 import { Quiz } from './pages/Quiz';
+import { Nova } from './pages/Nova';
+import { Jerelo } from './pages/Jerelo';
 
 function App() {
   const location = useLocation();
@@ -28,6 +30,8 @@ function App() {
         <Route path="/socials" element={<Socials />} />
         <Route path="/songs" element={<Songs />} />
         <Route path="/quiz" element={<Quiz />} />
+        <Route path="/nova" element={<Nova />} />
+        <Route path="/jerelo" element={<Jerelo />} />
       </Routes>
     </div>
   );

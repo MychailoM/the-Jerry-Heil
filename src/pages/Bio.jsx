@@ -17,6 +17,8 @@ export function Bio() {
               className="bio-photo"
               src="/photos/bio/main-photo.jpg"
               alt="Jerry Heil (Яна Шемаєва)"
+              fetchPriority="high"
+              decoding="async"
             />
           </div>
 

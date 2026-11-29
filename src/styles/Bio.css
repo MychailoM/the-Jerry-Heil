@@ -1,8 +1,4 @@
 
-/* ==============================
-   BIO PAGE
-============================== */
-
 .bio {
     position: relative;
     isolation: isolate;
@@ -31,10 +27,6 @@
     pointer-events: none;
 }
 
-/* ==============================
-   SHARED SECTION LAYOUT
-============================== */
-
 .bio-part {
     display: flex;
     justify-content: center;
@@ -54,10 +46,6 @@
     padding-left: 16px;
     margin: 0 auto;
 }
-
-/* ==============================
-   PHOTO CARDS
-============================== */
 
 .bio-photo-wrap {
     position: relative;
@@ -88,18 +76,12 @@
     border-radius: 11px;
 }
 
-@media (hover: hover) {
     .bio-photo-wrap:hover {
         transform: translateY(-4px);
         box-shadow:
             0 20px 45px rgba(0, 0, 0, 0.4),
             0 0 28px rgba(208, 222, 216, 0.2);
     }
-}
-
-/* ==============================
-   TEXT CARDS
-============================== */
 
 .bio-text-content {
     width: 100%;
@@ -113,10 +95,6 @@
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
 }
-
-/* ==============================
-   TITLES
-============================== */
 
 .bio-title {
     max-width: 100%;
@@ -132,10 +110,6 @@
     hyphens: auto;
 }
 
-/* ==============================
-   DECORATIVE LINE
-============================== */
-
 .bio-line {
     width: 56px;
     max-width: 100%;
@@ -145,10 +119,6 @@
     background: var(--gray-silver-mint);
     box-shadow: 0 0 14px var(--glow-mint);
 }
-
-/* ==============================
-   TEXT
-============================== */
 
 .bio-text {
     color: var(--gray-silver-mint);
@@ -171,10 +141,6 @@
     font-weight: 500;
 }
 
-/* ==============================
-   REVERSE SECTION
-============================== */
-
 @media (max-width: 719px) {
     .bio-part--reverse .bio-text-content {
         order: 2;
@@ -184,10 +150,6 @@
         order: 1;
     }
 }
-
-/* ==============================
-   SMALL PHONES
-============================== */
 
 @media (max-width: 360px) {
     .bio-part {
@@ -229,10 +191,6 @@
     }
 }
 
-/* ==============================
-   TABLET
-============================== */
-
 @media (min-width: 720px) {
     .bio {
         padding-bottom: 48px;
@@ -251,7 +209,6 @@
         padding-left: 24px;
     }
 
-    /* Звичайні секції: фото зліва, текст справа */
     .bio-photo-wrap {
         flex: 0 1 320px;
         width: 42%;
@@ -292,10 +249,6 @@
     }
 }
 
-/* ==============================
-   DESKTOP
-============================== */
-
 @media (min-width: 1100px) {
     .bio-part {
         padding: 36px 0;
@@ -335,10 +288,6 @@
     }
 }
 
-/* ==============================
-   ANIMATION
-============================== */
-
 @keyframes bio-appear {
     from {
         opacity: 0;
@@ -346,19 +295,5 @@
 
     to {
         opacity: 1;
-    }
-}
-
-/* ==============================
-   REDUCED MOTION
-============================== */
-
-@media (prefers-reduced-motion: reduce) {
-    .bio {
-        animation: none;
-    }
-
-    .bio-photo-wrap {
-        transition: none;
     }
 }
