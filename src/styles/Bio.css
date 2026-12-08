@@ -47,7 +47,7 @@
     margin: 0 auto;
 }
 
-.bio-photo-wrap {
+/* .bio-photo-wrap {
     position: relative;
     flex: 0 1 auto;
     width: 100%;
@@ -64,7 +64,7 @@
     transition:
         transform 0.35s ease,
         box-shadow 0.35s ease;
-}
+} */
 
 .bio-photo {
     display: block;
@@ -74,9 +74,15 @@
     object-fit: cover;
     object-position: center;
     border-radius: 11px;
+    box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.3),
+        0 0 20px var(--glow-mint);
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
 }
 
-    .bio-photo-wrap:hover {
+    .bio-photo:hover {
         transform: translateY(-4px);
         box-shadow:
             0 20px 45px rgba(0, 0, 0, 0.4),

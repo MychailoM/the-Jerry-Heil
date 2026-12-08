@@ -199,7 +199,6 @@ a {
 :root {
     --font-body: "Montserrat", sans-serif;
     --font-accent-gothic: "Birthstone", cursive;
-    --font-display-serif: "Cormorant Garamond", serif;
     --font-display-modern: "Unbounded", sans-serif;
     --font-heading-syne: "Syne", sans-serif;
 
@@ -275,5 +274,9 @@ body.home-page {
 
     ::-webkit-scrollbar-thumb {
         transition: none;
+    }
+
+    *{
+        transition:  none;
     }
 }

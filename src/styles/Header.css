@@ -31,16 +31,14 @@
     align-items: center;
 }
 
-.header-nav-link{
-    font-family: var(--font-heading-syne);
-    font-size: 18px;
+.header-nav-link {
+    border-bottom: 2px solid transparent;
+    transition: border-color .3s ease;
     color: var(--white-sky-tint);
-    font-weight: 400;
-    transition: all .3s ease;
 }
 
-.header-nav-link:hover{
-    border-bottom: 2px solid var(--white-sky-tint);
+.header-nav-link:hover {
+    border-bottom-color: var(--white-sky-tint);
 }
 
 .burger-btn{
