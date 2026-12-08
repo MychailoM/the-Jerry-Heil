@@ -1,12 +1,39 @@
 import { Header } from "../components/Header";
 import firstPersons from "../data/first-persons.json";
 import firstArtists from "../data/first-artists.json";
+import firstJereloVideos from "../data/first-jerelo-videos.json";
 import "./../styles/Jerelo.css";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export function Jerelo() {
   const [showAllPersons, setShowAllPersons] = useState(false);
   const [showAllArtists, setShowAllArtists] = useState(false);
+
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  const prevSlide = () => {
+    setCurrentIndex((prev) =>
+      prev === 0 ? firstJereloVideos.length - 1 : prev - 1,
+    );
+  };
+
+  const nextSlide = () => {
+    setCurrentIndex((prev) =>
+      prev === firstJereloVideos.length - 1 ? 0 : prev + 1,
+    );
+  };
+
+  useEffect(() => {
+    if (firstJereloVideos.length <= 1) return;
+
+    const intervalId = setInterval(() => {
+      setCurrentIndex((prev) =>
+        prev === firstJereloVideos.length - 1 ? 0 : prev + 1
+      );
+    }, 4000);
+
+    return () => clearInterval(intervalId);
+  }, []);
 
   return (
     <main className="main">
@@ -160,6 +187,51 @@ export function Jerelo() {
         <section className="videos">
           <div className="container">
             <h2 className="title">Запис виступу</h2>
+          </div>
+
+          <div className="carousel-wrap">
+            <button
+              className="carousel-button prev"
+              onClick={prevSlide}
+              aria-label="Попереднє зображення"
+            >
+              &#10094;
+            </button>
+            <div className="carousel">
+              <div
+                className="carousel-track"
+                style={{ transform: `translateX(-${currentIndex * 100}%)` }}
+              >
+                {firstJereloVideos.map((firstJereloVideo) => (
+                  <div className="carousel-slide" key={firstJereloVideo.id}>
+                    <img
+                      className="carousel-card-img"
+                      loading="lazy"
+                      src={`/photos/POS-videos/${firstJereloVideo.id}.png`}
+                      alt={firstJereloVideo.name}
+                    />
+                    <div className="carousel-info-wrap">
+                      <h3 className="carousel-card-name">
+                        {firstJereloVideo.name}
+                      </h3>
+                      <a
+                        className="carousel-card-link"
+                        href={firstJereloVideo.video}
+                      >
+                        Переглянути
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <button
+        className="carousel-button next"
+        onClick={nextSlide}
+        aria-label="Наступне зображення"
+      >
+        &#10095;
+      </button>
           </div>
         </section>
       </div>
