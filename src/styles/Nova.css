@@ -1,0 +1,273 @@
+.nova {
+    width: 100%;
+    position: relative;
+}
+
+.nova header {
+    background-color: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(1.5px);
+}
+
+.nova header a {
+    color: #d23f3c;
+}
+
+.nova header .header-logo {
+    color: #c33431;
+}
+
+.nova .header-nav-link:hover {
+    border-bottom-color: #c33431;
+}
+
+.nova-bg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 255, 255, 0.6);
+}
+
+.nova-hero{
+  display: flex;
+  align-items: center;
+  min-height: 89vh;
+  text-shadow: 4px 4px 8px var(--night-soft);
+  position: relative;
+}
+
+.nova-hero-content {
+    width: 100%;
+}
+
+.nova-hero-subtitle {
+    font-size: clamp(1.4rem, 4.5vw, 1.9rem);
+  line-height: 1.3;
+  text-shadow: 4px 4px 5px var(--night-soft);
+  margin-bottom: 16px;
+    color: #000;
+    font-weight: 500;
+    opacity: 0.7;
+}
+
+.nova-hero-title {
+    font-size: clamp(3rem, 8vw, 6rem);
+  line-height: 1.1;
+  font-weight: 800;
+  margin-bottom: 24px;
+  text-shadow: 6px 6px 12px var(--night-soft);
+    color: #d23f3c;
+}
+
+.nova-hero-description {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 580px;
+    color: #1f1f1f;
+    margin-bottom: 32px;
+}
+
+.nova-instagram-link {
+    color: #1f1f1f;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: 1px solid #1f1f1f;
+    max-width: 200px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.nova-instagram-icon {
+    fill: #1f1f1f;
+    transition: fill 0.3s ease;
+}
+
+.nova-instagram-link:hover,
+.nova-instagram-link:hover .nova-instagram-icon,
+.nova-instagram-icon:hover {
+    color: #d23f3c;
+    fill: #d23f3c;
+    border-color: #d23f3c;
+}
+
+.about {
+    background-color: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(2px);
+    padding: 40px 0;
+}
+
+.about-title {
+    color: #d23f3c;
+    font-size: 32px;
+    font-weight: 600;
+    margin-left: 7.5%;
+}
+
+.history-wrap {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 24px 5%;
+    gap: 4%;
+}
+
+.history-card {
+    width: 90%;
+    box-sizing: border-box;
+    padding: 3.5%;
+    background-color: rgb(255, 255, 255, 0.5);
+    backdrop-filter: blur(5px);
+    border-radius: 16px;
+}
+
+.history-card:nth-child(1) {
+    margin-bottom: 20px;
+}
+
+.history-card-subtitle {
+    font-size: 18px;
+    color: #d23f3c;
+    font-weight: 500;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.history-card-title {
+    font-size: 26px;
+    color: #2f2f2f;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.history-card-text {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #2b2b2b;
+}
+
+.nova-about-facts {
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 24px 2%;
+    gap: 24px 4%;
+    margin: 0 auto;
+}
+
+.nova-fact-item {
+    width: 90%;
+    box-sizing: border-box;
+    padding: 3.5%;
+    background-color: rgb(255, 255, 255, 0.5);
+    backdrop-filter: blur(5px);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.nova-fact-value{
+    font-size: 18px;
+    color: #d23f3c;
+    font-weight: 500;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.nova-fact-desc{
+    font-size: 16px;
+    line-height: 1.65;
+    color: #2b2b2b;
+}
+
+.nova-founders-list{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.nova-founder{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #1f1f1f2d;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.nova-founder:nth-child(1){
+    margin-bottom: 8px;
+}
+
+@media (min-width: 756px) {
+    .hero-content {
+        max-width: 40%;
+        padding: 4%;
+    }
+
+    .history-card {
+        width: 45%;
+    }
+
+    .history-card:nth-child(1) {
+    margin-bottom: 0px;
+}
+
+    .nova-fact-item {
+        width: 26%;
+        box-sizing: border-box;
+        padding: 3.5%;
+        background-color: rgb(255, 255, 255, 0.5);
+        backdrop-filter: blur(5px);
+        border-radius: 16px;
+    }
+
+    .nova-fact-item:nth-child(2) {
+        width: 68%;
+    }
+
+    .nova-year{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nova-year .nova-fact-value{
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .nova-year .nova-fact-desc{
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .nova-founders-list{
+    gap: 5%;
+}
+
+    .nova-founder{
+    width: 47.5%;
+}
+
+.nova-founder:nth-child(1){
+    margin-bottom: 0;
+}
+}
+

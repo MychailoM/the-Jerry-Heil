@@ -1,12 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
-
-/* ============================================================
-   ДЖЕРЕЛО — Jerry Heil
-   Палітра взята з фото: синє сценічне світло, білі сорочки,
-   чорні костюми. Фото на весь екран, поверх нього затемнення
-   зліва (під текст) і знизу (під списки людей).
-   ============================================================ */
-
 .main {
   --night: #030a18;
   --night-soft: rgba(3, 10, 24, 0.82);
@@ -46,7 +37,7 @@
   z-index: -1;
   pointer-events: none;
   background-color: var(--night);
-  background-image: url("/public/photos/jerelo/hero-bg-sec.png");
+  background-image: url("/public/photos/jerelo/hero-bg-sec.webp");
   background-size: cover;
   background-position: 55% center;
   background-repeat: no-repeat;
@@ -146,7 +137,7 @@
 .title {
   text-align: center;
   color: var(--text);
-  font-size: clamp(1.6rem, 7vw, 2.8rem);
+  font-size: clamp(1.8rem, 7.2vw, 3rem);
   margin-bottom: 28px;
 }
 
@@ -164,6 +155,9 @@
   justify-content: center;
   gap: 20px;
   border: 1px solid #e7eefb57;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
 
   opacity: 0;
   animation: loadPeopleCard 0.5s ease both;
@@ -225,6 +219,12 @@
   border-radius: 16px;
 }
 
+.carousel-button {
+  width: 52px;
+  height: 52px;
+  font-size: 32px;
+}
+
 .carousel-track {
   display: flex;
   transition: transform 0.5s ease-in-out;
@@ -257,14 +257,14 @@
   padding: 12px 0;
 }
 
-.carousel-card-name{
+.carousel-card-name {
   font-size: 20px;
   font-weight: 500;
   text-shadow: none;
   margin-bottom: 12px;
 }
 
-.carousel-card-link{
+.carousel-card-link {
   font-size: 20px;
   font-weight: 500;
   text-shadow: none;
@@ -273,7 +273,7 @@
   transition: color 0.3s ease;
 }
 
-.carousel-card-link:hover{
+.carousel-card-link:hover {
   color: var(--text-dim);
 }
 
@@ -323,6 +323,15 @@
     padding: 12px 24px;
     backdrop-filter: blur(4px);
     border-radius: 8px;
+    width: auto;
+  }
+
+  .carousel-wrap {
+    width: 80%;
+  }
+
+  .carousel {
+    width: 80%;
   }
 
   .carousel-card-img {
@@ -333,7 +342,7 @@
     padding: 24px 0;
   }
 
-  .carousel-card-name{
-  font-size: 32px;
-}
+  .carousel-card-name {
+    font-size: 32px;
+  }
 }
