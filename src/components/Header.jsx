@@ -52,27 +52,27 @@ export function Header() {
       <div className="mobileMenu">
         <ul className="mobileMenu-nav-list">
             <li className="mobileMenu-nav-item">
-              <NavLink to="/" className="header-nav-link">
+              <NavLink onClick={() => setMobileMenu(false)} to="/" className="header-nav-link">
                 Головна
               </NavLink>
             </li>
             <li className="mobileMenu-nav-item">
-              <NavLink to="/bio" className="header-nav-link">
+              <NavLink onClick={() => setMobileMenu(false)} to="/bio" className="header-nav-link">
                 Біографія
               </NavLink>
             </li>
             <li className="mobileMenu-nav-item">
-              <NavLink to="/socials" className="header-nav-link">
+              <NavLink onClick={() => setMobileMenu(false)} to="/socials" className="header-nav-link">
                 Соц.Мережі
               </NavLink>
             </li>
             <li className="mobileMenu-nav-item">
-              <NavLink to="/songs" className="header-nav-link">
+              <NavLink onClick={() => setMobileMenu(false)} to="/songs" className="header-nav-link">
                 Музика
               </NavLink>
             </li>
             <li className="mobileMenu-nav-item">
-              <NavLink to="/quiz" className="header-nav-link">
+              <NavLink onClick={() => setMobileMenu(false)} to="/quiz" className="header-nav-link">
                 Вікторина
               </NavLink>
             </li>
