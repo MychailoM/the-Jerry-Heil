@@ -89,17 +89,17 @@ body:has(.header.active) {
     transform: translateY(-1.25px) rotate(-45deg);
 }
 
-.mobileMenu{
-    position: fixed;
-    top: 104px;
-    background-color: rgba(0, 0, 0, 0.6);
-    backdrop-filter: blur(8px);
-    width: 100vw;
-    height: calc(100vh - 104px);
-    z-index: 999;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.mobileMenu {
+  position: fixed;
+  inset: 104px 0 0 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  height: calc(100dvh - 82px);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
 }
 
 .mobileMenu-nav-list{
