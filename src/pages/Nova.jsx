@@ -73,63 +73,72 @@ export function Nova() {
             </div>
           </div>
           <div className="nova-about-facts">
-  <div className="nova-fact-item nova-year">
-    <span className="nova-fact-value">2023</span>
-    <span className="nova-fact-desc">Рік заснування лейблу</span>
-  </div>
+            <div className="nova-fact-item nova-year">
+              <span className="nova-fact-value">2023</span>
+              <span className="nova-fact-desc">Рік заснування лейблу</span>
+            </div>
 
-  <div className="nova-fact-item nova-founders-card">
-    <span className="nova-fact-value">Співзасновники проєкту</span>
+            <div className="nova-fact-item nova-founders-card">
+              <span className="nova-fact-value">Співзасновники проєкту</span>
 
-    <div className="nova-founders-list">
-      <div className="nova-founder">
-        <span className="nova-founder-name">Jerry Heil</span>
-        <a
-          className="nova-founder-link"
-          href="https://www.instagram.com/thejerryheil/"
-          target="_blank"
-          rel="noreferrer"
-        >
-          <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                aria-hidden="true"
-                className="nova-instagram-icon"
-              >
-                <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm8.88 2.12a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z" />
-              </svg>
-        </a>
-      </div>
+              <div className="nova-founders-list">
+                <div className="nova-founder">
+                  <span className="nova-founder-name">Jerry Heil</span>
+                  <a
+                    className="nova-founder-link"
+                    href="https://www.instagram.com/thejerryheil/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                      className="nova-instagram-icon"
+                    >
+                      <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm8.88 2.12a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z" />
+                    </svg>
+                  </a>
+                </div>
 
-      <div className="nova-founder">
-        <span className="nova-founder-name">Тарас Себестянович</span>
-        <a
-          className="nova-founder-link"
-          href="https://www.instagram.com/taras_seb/"
-          target="_blank"
-          rel="noreferrer"
-        >
-          <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                aria-hidden="true"
-                className="nova-instagram-icon"
-              >
-                <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm8.88 2.12a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z" />
-              </svg>
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
+                <div className="nova-founder">
+                  <span className="nova-founder-name">Тарас Себестянович</span>
+                  <a
+                    className="nova-founder-link"
+                    href="https://www.instagram.com/taras_seb/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                      className="nova-instagram-icon"
+                    >
+                      <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm8.88 2.12a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
+      <footer className="footer">
+        <div className="container">
+          <img
+            className="footer-img"
+            src="/photos/nova/nova-footer.webp"
+            alt="NOVA"
+          />
+        </div>
+      </footer>
     </main>
   );
 }

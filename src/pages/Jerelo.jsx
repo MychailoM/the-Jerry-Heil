@@ -234,6 +234,15 @@ export function Jerelo() {
       </button>
           </div>
         </section>
+        <footer className="footer">
+        <div className="container">
+          <img
+            className="footer-img"
+            src="/photos/jerelo/jerelo-footer-bg.webp"
+            alt="JERELO"
+          />
+        </div>
+      </footer>
       </div>
     </main>
   );
