@@ -6,10 +6,6 @@ export function Bio() {
     <main className="bio">
       <div className="bio__overlay" />
       <Header />
-
-       
-
-      {/* Основна біографія */}
       <section className="bio-part">
         <div className="container">
           <div className="bio-photo-wrap">
@@ -43,7 +39,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Ранні роки */}
       <section className="bio-part bio-part--reverse">
         <div className="container">
           <div className="bio-text-content">
@@ -84,7 +79,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Початок музичної кар'єри */}
       <section className="bio-part">
         <div className="container">
           <div className="bio-photo-wrap">
@@ -131,7 +125,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Участь у Х-Факторі */}
       <section className="bio-part bio-part--reverse">
         <div className="container">
           <div className="bio-text-content">
@@ -164,7 +157,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Національні відбори */}
       <section className="bio-part">
         <div className="container">
           <div className="bio-photo-wrap">
@@ -231,7 +223,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Євробачення 2024 */}
       <section className="bio-part bio-part--reverse">
         <div className="container">
           <div className="bio-text-content">
@@ -270,7 +261,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Веганство */}
       <section className="bio-part">
         <div className="container">
           <div className="bio-photo-wrap">
@@ -311,7 +301,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Музична освіта */}
       <section className="bio-part bio-part--reverse">
         <div className="container">
           <div className="bio-text-content">
@@ -351,7 +340,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Дискографія */}
       <section className="bio-part">
         <div className="container">
           <div className="bio-photo-wrap">
@@ -396,7 +384,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Власний лейбл */}
       <section className="bio-part bio-part--reverse">
         <div className="container">
           <div className="bio-text-content">
@@ -433,7 +420,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Нагороди */}
       <section className="bio-part">
         <div className="container">
           <div className="bio-photo-wrap">
@@ -471,7 +457,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Благодійність */}
       <section className="bio-part bio-part--reverse">
         <div className="container">
           <div className="bio-text-content">
@@ -509,7 +494,6 @@ export function Bio() {
         </div>
       </section>
 
-      {/* Цікаві факти */}
       <section className="bio-part">
         <div className="container">
           <div className="bio-photo-wrap">

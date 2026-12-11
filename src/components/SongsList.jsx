@@ -1,4 +1,3 @@
-
 import { useEffect, useMemo, useState } from "react";
 import songs from "./../data/songs.json";
 import "./../styles/SongsList.css";
@@ -110,7 +109,6 @@ export function SongsList() {
         ))}
       </ul>
 
-      {/* Модальне вікно */}
       {selectedSong && (
         <div
           className="songs-modal-overlay"
