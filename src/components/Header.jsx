@@ -5,8 +5,6 @@ import { useState } from "react";
 export function Header() {
   const [mobileMenu, setMobileMenu] = useState(false);
   return (
-    <>
-    
     <header className={mobileMenu?"header active": "header"}>
       <div className="container header-container">
         <div className="header-logo-wrap">
@@ -49,9 +47,8 @@ export function Header() {
             <span className="burger-btn-line"></span>
           </button>
         </nav>
-      </div>      
-    </header>
-    {mobileMenu === true ? 
+      </div>  
+      {mobileMenu === true ? 
       <div className="mobileMenu">
         <ul className="mobileMenu-nav-list">
             <li className="mobileMenu-nav-item">
@@ -81,7 +78,8 @@ export function Header() {
             </li>
           </ul>
       </div>
-      : <></>}
-    </>
+      : <></>}    
+    </header>
   );
 }
+
