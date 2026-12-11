@@ -1,13 +1,17 @@
 import { Link, NavLink } from "react-router-dom";
-import './../styles/Header.css';
+import "./../styles/Header.css";
+import { useState } from "react";
 
 export function Header() {
+  const [mobileMenu, setMobileMenu] = useState(false);
   return (
-    <header className="header">
+    <>
+    
+    <header className={mobileMenu?"header active": "header"}>
       <div className="container header-container">
         <div className="header-logo-wrap">
           <Link className="header-logo" to="/">
-            Jerry Heil            
+            Jerry Heil
           </Link>
         </div>
         <nav className="header-nav">
@@ -18,17 +22,17 @@ export function Header() {
               </NavLink>
             </li>
             <li className="header-nav-item">
-              <NavLink to="/" className="header-nav-link">
+              <NavLink to="/bio" className="header-nav-link">
                 Біографія
               </NavLink>
             </li>
             <li className="header-nav-item">
-              <NavLink to="/bio" className="header-nav-link">
+              <NavLink to="/socials" className="header-nav-link">
                 Соц.Мережі
               </NavLink>
             </li>
             <li className="header-nav-item">
-              <NavLink to="/" className="header-nav-link">
+              <NavLink to="/songs" className="header-nav-link">
                 Музика
               </NavLink>
             </li>
@@ -39,13 +43,45 @@ export function Header() {
             </li>
           </ul>
 
-          <button className="burger-btn" type="button">
+          <button onClick={() => setMobileMenu(!mobileMenu)} className={mobileMenu?"burger-btn active": "burger-btn"} type="button">
             <span className="burger-btn-line"></span>
             <span className="burger-btn-line"></span>
             <span className="burger-btn-line"></span>
           </button>
         </nav>
-      </div>
+      </div>      
     </header>
+    {mobileMenu === true ? 
+      <div className="mobileMenu">
+        <ul className="mobileMenu-nav-list">
+            <li className="mobileMenu-nav-item">
+              <NavLink to="/" className="header-nav-link">
+                Головна
+              </NavLink>
+            </li>
+            <li className="mobileMenu-nav-item">
+              <NavLink to="/bio" className="header-nav-link">
+                Біографія
+              </NavLink>
+            </li>
+            <li className="mobileMenu-nav-item">
+              <NavLink to="/socials" className="header-nav-link">
+                Соц.Мережі
+              </NavLink>
+            </li>
+            <li className="mobileMenu-nav-item">
+              <NavLink to="/songs" className="header-nav-link">
+                Музика
+              </NavLink>
+            </li>
+            <li className="mobileMenu-nav-item">
+              <NavLink to="/quiz" className="header-nav-link">
+                Вікторина
+              </NavLink>
+            </li>
+          </ul>
+      </div>
+      : <></>}
+    </>
   );
 }
