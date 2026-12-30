@@ -30,7 +30,7 @@ export function Jerelo() {
       setCurrentIndex((prev) =>
         prev === firstJereloVideos.length - 1 ? 0 : prev + 1
       );
-    }, 4000);
+    }, 7000);
 
     return () => clearInterval(intervalId);
   }, []);
@@ -207,7 +207,7 @@ export function Jerelo() {
                     <img
                       className="carousel-card-img"
                       loading="lazy"
-                      src={`/photos/POS-videos/${firstJereloVideo.id}.png`}
+                      src={`/photos/POS-videos/${firstJereloVideo.id}.webp`}
                       alt={firstJereloVideo.name}
                     />
                     <div className="carousel-info-wrap">
